@@ -2,7 +2,6 @@
 
 Este proyecto es una práctica de desarrollo en Android utilizando el **SDK de Supabase** y diversos **Contenedores** para la visualización de datos.
 
-<p align="center">
 <img src="app/src/main/res/drawable/captura.png" alt="Captura de pantalla" width="300">
 
 ## Descripción de la Actividad
